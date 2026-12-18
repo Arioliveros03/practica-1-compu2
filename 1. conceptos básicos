@@ -1,0 +1,10 @@
+Conceptos básicos que verás a diario
+Repositorio (repo): carpeta del proyecto con su historial de versiones (puede ser público o privado).
+
+Commit: una "foto" o guardado de tus cambios con un mensaje corto que explica qué hiciste.
+
+Rama (branch): una línea paralela de trabajo para probar cambios sin romper la versión principal (main).
+
+Pull Request (PR): solicitud para fusionar los cambios de una rama hacia otra tras revisarlos.
+
+Fork y Clone: fork copia el repo de otra persona a tu cuenta; clone descarga un repo a tu computadora.
