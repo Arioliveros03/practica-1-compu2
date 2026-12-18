@@ -6,4 +6,5 @@ practicas
 cosas que provoca compu 2 
 
 #introducción 
+
 GitHub es una plataforma en la nube que te permite guardar, organizar y compartir tus proyectos de código usando Git (un sistema de control de versiones). Puedes imaginarlo como un Google Drive pensado específicamente para programadores y analistas de datos, pero mucho más potente para llevar el historial exacto de cada cambio.
